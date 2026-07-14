@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GRAVITY // a particle playground</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <canvas id="canvas"></canvas>
+
+  <div id="ui">
+    <h1 id="title">GRAVITY<span>.</span></h1>
+    <p id="subtitle">click &amp; drag to bend the field · press keys 1-5 for modes</p>
+
+    <div id="panel">
+      <div class="stat">
+        <span class="label">particles</span>
+        <span class="value" id="stat-count">0</span>
+      </div>
+      <div class="stat">
+        <span class="label">mode</span>
+        <span class="value" id="stat-mode">attract</span>
+      </div>
+      <div class="stat">
+        <span class="label">fps</span>
+        <span class="value" id="stat-fps">0</span>
+      </div>
+    </div>
+
+    <div id="controls">
+      <button data-mode="attract" class="mode-btn active">1 · Attract</button>
+      <button data-mode="repel" class="mode-btn">2 · Repel</button>
+      <button data-mode="vortex" class="mode-btn">3 · Vortex</button>
+      <button data-mode="explode" class="mode-btn">4 · Explode</button>
+      <button data-mode="rainbow" class="mode-btn">5 · Rainbow</button>
+    </div>
+
+    <div id="sliders">
+      <label>
+        Particle count
+        <input type="range" id="countSlider" min="50" max="2000" value="500" />
+      </label>
+      <label>
+        Trail length
+        <input type="range" id="trailSlider" min="0" max="95" value="85" />
+      </label>
+    </div>
+
+    <button id="resetBtn">⟳ Reset field</button>
+  </div>
+
+  <div id="hint">move your mouse into the void</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
